@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Arvinth Rupesh - Portfolio</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet" />
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            primary: '#00FFC6', // Fluorescent mint
+            surface: '#FDFEFF', // Light background
+            darksurface: '#0F0F0F' // Dark background
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+
+<body class="bg-surface dark:bg-darksurface text-black dark:text-white transition-colors duration-500">
+
+  <!-- Theme Toggle -->
+  <div class="fixed top-4 left-4 z-50">
+    <button onclick="toggleTheme()" class="bg-primary text-black px-3 py-2 rounded-full font-semibold shadow-md hover:scale-105 transition">
+      <span id="theme-icon" class="fas fa-moon"></span>
+    </button>
+  </div>
+
+  <!-- Navbar -->
+  <nav class="fixed top-0 w-full bg-surface dark:bg-darksurface/90 backdrop-blur border-b border-gray-300 dark:border-gray-700 z-40">
+    <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold text-primary"></h1>
+      <div class="hidden md:flex space-x-6">
+        <a href="#home" class="hover:text-primary">Home</a>
+        <a href="#about" class="hover:text-primary">About</a>
+        <a href="#projects" class="hover:text-primary">Projects</a>
+        <a href="#skills" class="hover:text-primary">Skills</a>
+        <a href="#certificates" class="hover:text-primary">Certificates</a>
+        <a href="#technical-events" class="hover:text-primary">Events</a>
+        <a href="#contact" class="hover:text-primary">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Home -->
+  <section id="home" class="min-h-screen flex items-center justify-center px-6 md:px-20 pt-24 bg-surface dark:bg-darksurface">
+    <div class="bg-white dark:bg-gray-900 rounded-2xl shadow-xl border border-gray-300 dark:border-gray-700 p-8 md:p-12 flex flex-col md:flex-row items-center gap-10 transform hover:scale-[1.02] transition duration-300" data-aos="fade-up">
+
+      <!-- Profile Image -->
+      <div class="w-40 h-40 md:w-64 md:h-64 rounded-full overflow-hidden border-4 border-primary shadow-lg flex-shrink-0">
+        <img src="arvinth.jpg" class="w-full h-full object-cover" alt="Profile">
+      </div>
+
+      <!-- Text & Buttons -->
+      <div class="text-center md:text-left space-y-4">
+        <h1 class="text-4xl md:text-5xl font-bold text-primary">
+          Hello, I am Arvinth Rupesh
+        </h1>
+        <p class="text-lg italic text-gray-500 dark:text-gray-400">
+          "Turning ideas into reality through code."
+        </p>
+        <p class="text-lg text-gray-700 dark:text-gray-300">
+          A passionate Computer Science student enthusiastic about solving real-world problems using modern technologies. I specialize in full-stack development, AI applications, and cloud integration, with a strong foundation in programming, database management, and system operations. I enjoy turning innovative ideas into practical solutions that create real impact. Always eager to learn and adapt to emerging tools and frameworks, I thrive in both individual and collaborative environments. Let’s build something impactful together!
+        </p>
+        <div class="flex justify-center md:justify-start gap-4 flex-wrap">
+          <a href="https://github.com/98946arvinth" target="_blank" class="bg-primary text-black px-6 py-2 rounded hover:opacity-90 transition flex items-center gap-2 font-semibold">
+            <i class="fab fa-github"></i> GitHub
+          </a>
+          <a href="resume.pdf" download class="border-2 border-primary text-primary px-6 py-2 rounded hover:bg-primary hover:text-black transition flex items-center gap-2 font-semibold">
+            <i class="fas fa-download"></i> Resume
+          </a>
+          <a href="https://www.linkedin.com/in/arvinth-rupesh-08888422a" target="_blank" class="bg-blue-600 text-white px-6 py-2 rounded hover:bg-blue-700 transition flex items-center gap-2 font-semibold">
+            <i class="fab fa-linkedin"></i> LinkedIn
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <div class="max-w-3xl mx-auto text-center md:text-left" data-aos="fade-up">
+      <h2 class="text-4xl font-bold text-primary mb-6">About Me</h2>
+      <p class="text-lg dark:text-gray-300 leading-relaxed">
+        I am a results-driven Computer Science Engineering student with a strong foundation in programming, database management, and system operations. I’m passionate about solving real-world problems through technology and thrive in both individual and team-based environments. My strengths lie in problem-solving, leadership, and effective communication, enabling me to deliver projects on time while maintaining quality. I am eager to contribute to innovative projects where creativity, technical skills, and dedication come together to make an impact.
+      </p>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section id="education" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <h2 class="text-4xl font-bold text-center text-primary mb-12">Education</h2>
+    <div class="max-w-4xl mx-auto space-y-6" data-aos="fade-up">
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">
+        <h3 class="text-2xl font-semibold text-primary">B.E. Computer Science Engineering</h3>
+        <p class="text-gray-700 dark:text-gray-300">Mepco Schlenk Engineering College, Sivakasi</p>
+        <p class="text-gray-500 dark:text-gray-400">2021 – Present | CGPA: 7.75</p>
+      </div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">
+        <h3 class="text-2xl font-semibold text-primary">Higher Secondary School Certificate</h3>
+        <p class="text-gray-700 dark:text-gray-300">Shri Renuga Vidhyalayam Matric Hr. Sec. School, Theni</p>
+        <p class="text-gray-500 dark:text-gray-400">2020 – 2021 | Percentage: 91.5%</p>
+      </div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">
+        <h3 class="text-2xl font-semibold text-primary">Secondary School Leaving Certificate</h3>
+        <p class="text-gray-700 dark:text-gray-300">Shri Renuga Vidhyalayam Matric Hr. Sec. School, Theni</p>
+        <p class="text-gray-500 dark:text-gray-400">2018 – 2019 | Percentage: 88.4%</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <!-- Projects -->
+<section id="projects" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+  <h2 class="text-4xl font-bold text-center text-primary mb-12">Projects</h2>
+  <div class="space-y-8">
+
+    <!-- Online Matrimony -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-6 border dark:border-gray-700 shadow-lg hover:shadow-primary/30 transition" data-aos="fade-up">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fas fa-heart text-primary text-3xl"></i>
+        <h3 class="text-2xl font-semibold text-primary">Online Matrimony</h3>
+      </div>
+      <p class="dark:text-gray-300">A user-friendly application that helps users find their perfect match by creating profiles, searching for partners, and connecting seamlessly. Fully implemented with CRUD operations to manage profiles effectively.</p>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-2"><strong>Tools & Environment:</strong> NetBeans, JDBC</p>
+    </div>
+
+    <!-- Cargo Management System -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-6 border dark:border-gray-700 shadow-lg hover:shadow-primary/30 transition" data-aos="fade-up" data-aos-delay="100">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fas fa-boxes text-primary text-3xl"></i>
+        <h3 class="text-2xl font-semibold text-primary">Cargo Management System</h3>
+      </div>
+      <p class="dark:text-gray-300">A database-driven solution for managing shipments, stocks, and logistics records. Automates data storage and retrieval for efficient cargo operations.</p>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-2"><strong>Tools & Environment:</strong> SQL, Oracle</p>
+    </div>
+
+    <!-- Online Food Delivery Management System App -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-6 border dark:border-gray-700 shadow-lg hover:shadow-primary/30 transition" data-aos="fade-up" data-aos-delay="200">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fas fa-utensils text-primary text-3xl"></i>
+        <h3 class="text-2xl font-semibold text-primary">Online Food Delivery Management System App</h3>
+      </div>
+      <p class="dark:text-gray-300">A responsive web application where customers can browse menus, place orders, and manage their cart easily. Designed with an intuitive interface for seamless food ordering.</p>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-2"><strong>Tools & Environment:</strong> Angular, Node.js, VS Code</p>
+    </div>
+
+    <!-- Pest Detection in Agriculture -->
+    <div class="bg-white dark:bg-gray-900 rounded-xl p-6 border dark:border-gray-700 shadow-lg hover:shadow-primary/30 transition" data-aos="fade-up" data-aos-delay="300">
+      <div class="flex items-center gap-3 mb-3">
+        <i class="fas fa-bug text-primary text-3xl"></i>
+        <h3 class="text-2xl font-semibold text-primary">Pest Detection in Agriculture</h3>
+      </div>
+      <p class="dark:text-gray-300">An AI-based model that detects pests in agricultural fields using deep learning image classification techniques. Helps farmers take early action to prevent crop damage.</p>
+      <p class="text-sm text-gray-500 dark:text-gray-400 mt-2"><strong>Tools & Environment:</strong> Jupyter Notebook, Google Colab</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Skills -->
+  <section id="skills" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <h2 class="text-4xl font-bold text-center text-primary mb-12">Skills</h2>
+    <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-6 justify-items-center text-center" data-aos="fade-up">
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fab fa-java text-3xl text-primary"></i><span>Java</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fab fa-python text-3xl text-primary"></i><span>Python</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fas fa-database text-3xl text-primary"></i><span>SQL</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fas fa-code text-3xl text-primary"></i><span>C</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fas fa-server text-3xl text-primary"></i><span>DBMS</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fab fa-linux text-3xl text-primary"></i><span>Linux</span>
+      </div>
+      <div class="flex flex-col items-center bg-white dark:bg-gray-900 px-4 py-3 rounded-xl shadow">
+        <i class="fab fa-css3-alt text-3xl text-primary"></i><span>CSS</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certificates -->
+  <section id="certificates" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <h2 class="text-4xl font-bold text-center text-primary mb-12">Certificates</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto" data-aos="fade-up">
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">RHCSA</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">C – HackerRank</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">SQL – Infosys</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">OOPS – Infosys</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">DBMS – Infosys</div>
+    </div>
+  </section>
+
+  <!-- Technical Events -->
+  <section id="technical-events" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <h2 class="text-4xl font-bold text-center text-primary mb-12">Technical Events</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-6 max-w-4xl mx-auto" data-aos="fade-up">
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">Presented Li-Fi paper at Kongu Engineering College</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">Participated in Cybercrime Workshop</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">Attended AI Workshop by PALS</div>
+      <div class="bg-white dark:bg-gray-900 p-6 rounded-xl shadow border dark:border-gray-700">Presented Fingerprint Door Latch at Tech Expo</div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-20 px-6 md:px-20 bg-surface dark:bg-darksurface">
+    <h2 class="text-4xl font-bold text-center text-primary mb-12">Contact Me</h2>
+    <div class="max-w-xl mx-auto space-y-6" data-aos="fade-up">
+      <form class="space-y-4">
+        <input type="text" placeholder="Name" class="w-full px-4 py-2 rounded border bg-white dark:bg-gray-900 dark:text-white">
+        <input type="email" placeholder="Email" class="w-full px-4 py-2 rounded border bg-white dark:bg-gray-900 dark:text-white">
+        <textarea rows="4" placeholder="Message" class="w-full px-4 py-2 rounded border bg-white dark:bg-gray-900 dark:text-white"></textarea>
+        <button type="submit" class="bg-primary text-black px-6 py-2 rounded hover:opacity-90 transition font-semibold">Send</button>
+      </form>
+    </div>
+  </section>
+  <!-- Footer -->
+<footer class="bg-surface dark:bg-darksurface border-t border-gray-300 dark:border-gray-700 py-8 mt-12">
+  <div class="max-w-6xl mx-auto px-6 md:px-20 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+
+    <!-- Contact Info -->
+    <div>
+      <h3 class="text-xl font-semibold text-primary mb-4">Contact</h3>
+      <p class="text-gray-700 dark:text-gray-300"><i class="fas fa-phone-alt mr-2 text-primary"></i>+91-9894699285</p>
+      <p class="text-gray-700 dark:text-gray-300"><i class="fas fa-envelope mr-2 text-primary"></i>arvinthrupesh@gmail.com</p>
+      <p class="text-gray-700 dark:text-gray-300"><i class="fas fa-map-marker-alt mr-2 text-primary"></i>Theni, Tamil Nadu, India</p>
+    </div>
+
+    <!-- Quick Links -->
+    <div>
+      <h3 class="text-xl font-semibold text-primary mb-4">Quick Links</h3>
+      <ul class="space-y-2">
+        <li><a href="#home" class="hover:text-primary">Home</a></li>
+        <li><a href="#about" class="hover:text-primary">About</a></li>
+        <li><a href="#projects" class="hover:text-primary">Projects</a></li>
+        <li><a href="#skills" class="hover:text-primary">Skills</a></li>
+        <li><a href="#contact" class="hover:text-primary">Contact</a></li>
+      </ul>
+    </div>
+
+    <!-- Social Media -->
+    <div>
+      <h3 class="text-xl font-semibold text-primary mb-4">Follow Me</h3>
+      <div class="flex justify-center md:justify-start gap-4 text-2xl">
+        <a href="https://github.com/98946arvinth" target="_blank" class="hover:text-primary"><i class="fab fa-github"></i></a>
+        <a href="https://www.linkedin.com/in/arvinth-rupesh-08888422a" target="_blank" class="hover:text-primary"><i class="fab fa-linkedin"></i></a>
+        <a href="mailto:arvinthrupesh@gmail.com" class="hover:text-primary"><i class="fas fa-envelope"></i></a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Bottom Footer -->
+  <div class="mt-8 border-t border-gray-300 dark:border-gray-700 pt-4 text-center text-gray-500 dark:text-gray-400 text-sm">
+    © 2025 Arvinth Rupesh. All Rights Reserved.
+  </div>
+</footer>
+
+
+  <!-- Scripts -->
+  <script src="https://unpkg.com/aos@next/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800 });
+    const themeIcon = document.getElementById("theme-icon");
+
+    function toggleTheme() {
+      const html = document.documentElement;
+      html.classList.toggle("dark");
+      const isDark = html.classList.contains("dark");
+      localStorage.setItem("theme", isDark ? "dark" : "light");
+      themeIcon.className = isDark ? "fas fa-sun" : "fas fa-moon";
+    }
+
+    window.onload = () => {
+      const savedTheme = localStorage.getItem("theme");
+      if (savedTheme === "dark") {
+        document.documentElement.classList.add("dark");
+        themeIcon.className = "fas fa-sun";
+      }
+    };
+  </script>
+
+</body>
+</html>
